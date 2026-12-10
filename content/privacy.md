@@ -29,7 +29,7 @@ This page explains what information is collected when you visit **harikt.com** (
 
 Learn more in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
 
-**Analytics (Google Analytics, via Google Tag Manager).** Some pages here, including the PSC Revision study app, use Google Analytics to count visits and see which pages are used, so I can improve them. Google Analytics uses cookies and collects information such as the pages you view, how long you stay, your approximate location (from your IP address), and your device and browser type. I see only combined statistics, not who you are. You can opt out with the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout). See [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
+**Analytics (Google Analytics, via Google Tag Manager).** This site, including the PSC Revision study app, uses Google Analytics to count visits and see which pages are used, so I can improve them. Google Analytics uses cookies and collects information such as the pages you view, how long you stay, your approximate location (from your IP address), and your device and browser type. I see only combined statistics, not who you are. You can opt out with the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout). See [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 
 **No accounts.** There are no user accounts or sign-ins on this site.
 

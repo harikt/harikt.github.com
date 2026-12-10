@@ -103,6 +103,10 @@ canonifyURLs = false
     pageRef = "/about"
     weight = 5
   [[menu.main]]
+    name = "PSC Revision"
+    url = "/psc/"
+    weight = 15
+  [[menu.main]]
     name = "Tags"
     pageRef = "/tags"
     weight = 20
