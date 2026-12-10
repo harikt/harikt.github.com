@@ -38,6 +38,11 @@ canonifyURLs = false
   # secret key stays on the mailer). Empty: no widget, the form sends as before.
   turnstileSiteKey = "0x4AAAAAAFOlcALDMTJKfwhq"
 
+  # Google AdSense: the theme adds the AdSense script and the google-adsense-account
+  # meta tag to every page when this is set. Same publisher ID as static/ads.txt.
+  [params.advertisement]
+    adsense = "ca-pub-7042158324915190"
+
   [params.sitemap]
     excludedKinds = []
 
@@ -105,3 +110,11 @@ canonifyURLs = false
     name = "Contact"
     pageRef = "/contact"
     weight = 30
+  [[menu.footer]]
+    name = "Privacy Policy"
+    pageRef = "/privacy"
+    weight = 10
+  [[menu.footer]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 20
