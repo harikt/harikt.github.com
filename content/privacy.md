@@ -1,6 +1,6 @@
 ---
 title: "Privacy Policy"
-description: "How harikt.com handles your information: no accounts or tracking of our own, a contact form that only sends your message, and Google AdSense advertising cookies."
+description: "How harikt.com handles your information: no accounts, a contact form that only sends your message, Google Analytics visit statistics and Google AdSense advertising cookies."
 type: "page"
 showDate: false
 showAuthor: false
@@ -29,7 +29,9 @@ This page explains what information is collected when you visit **harikt.com** (
 
 Learn more in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
 
-**No analytics or tracking of my own.** I do not run my own analytics, tracking pixels or user accounts on this site.
+**Analytics (Google Analytics, via Google Tag Manager).** Some pages here, including the PSC Revision study app, use Google Analytics to count visits and see which pages are used, so I can improve them. Google Analytics uses cookies and collects information such as the pages you view, how long you stay, your approximate location (from your IP address), and your device and browser type. I see only combined statistics, not who you are. You can opt out with the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout). See [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
+
+**No accounts.** There are no user accounts or sign-ins on this site.
 
 ## Data stored in your browser
 
